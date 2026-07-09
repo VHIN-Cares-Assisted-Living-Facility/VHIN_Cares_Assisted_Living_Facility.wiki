@@ -8,7 +8,9 @@ Personalized care allows seniors to receive the right level of assistance while 
 
 
 <img width="900" height="474" alt="VHIN Cares-Assisted Living Facilities" src="https://github.com/user-attachments/assets/f851e1d2-d9e5-46ed-be8a-f1514a2b00d0" />
-**Qualified and Compassionate Caregivers**
+
+
+****Qualified and Compassionate Caregivers****
 
 The quality of caregivers plays a significant role in the resident experience. Families should inquire about staff training, certifications, and caregiver-to-resident ratios.
 Compassionate caregivers not only provide physical assistance but also offer emotional support and companionship. Positive interactions between staff and residents often indicate a caring and supportive environment.
